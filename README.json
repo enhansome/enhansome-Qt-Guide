@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "Furkanzmc",
             "repo": "QML-Coding-Guide",
-            "stars": 611,
+            "stars": 610,
             "topics": [
               "qml",
               "qt"
@@ -186,7 +186,7 @@
             "open_issues": 10,
             "owner": "carlonluca",
             "repo": "pot",
-            "stars": 178,
+            "stars": 179,
             "topics": []
           },
           "first_seen": "2026-08-28T13:18:11.765Z"
@@ -256,7 +256,7 @@
             "open_issues": 25,
             "owner": "larpon",
             "repo": "QtFirebase",
-            "stars": 288,
+            "stars": 287,
             "topics": [
               "admob",
               "analytics",
@@ -357,11 +357,11 @@
             "id": 81598961,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:02:11Z",
-            "open_issues": 9379,
+            "last_commit": "2026-12-02T23:02:04Z",
+            "open_issues": 9400,
             "owner": "python",
             "repo": "cpython",
-            "stars": 78511,
+            "stars": 78416,
             "topics": []
           },
           "first_seen": "2026-08-28T13:18:11.765Z"
@@ -378,11 +378,11 @@
             "id": 81598961,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:02:11Z",
-            "open_issues": 9379,
+            "last_commit": "2026-12-02T23:02:04Z",
+            "open_issues": 9400,
             "owner": "python",
             "repo": "cpython",
-            "stars": 78511,
+            "stars": 78416,
             "topics": []
           },
           "first_seen": "2026-08-28T13:18:11.765Z"
@@ -407,8 +407,8 @@
                 "id": 104416990,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-01T17:31:10Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-02T07:44:44Z",
+                "open_issues": 15,
                 "owner": "curl",
                 "repo": "curl-fuzzer",
                 "stars": 101,
@@ -460,10 +460,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2024-12-17T17:30:35Z",
-                "open_issues": 372,
+                "open_issues": 374,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38784,
+                "stars": 38806,
                 "topics": [
                   "api",
                   "api-client",
@@ -532,7 +532,7 @@
                 "open_issues": 42,
                 "owner": "asciimoo",
                 "repo": "wuzz",
-                "stars": 10758,
+                "stars": 10761,
                 "topics": [
                   "cli",
                   "curl",
@@ -558,10 +558,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-26T19:10:24Z",
-                "open_issues": 159,
+                "open_issues": 158,
                 "owner": "vi",
                 "repo": "websocat",
-                "stars": 8765,
+                "stars": 8766,
                 "topics": [
                   "cli",
                   "command-line",
@@ -601,11 +601,11 @@
             "id": 10744183,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T17:54:00Z",
-            "open_issues": 493,
+            "last_commit": "2026-12-02T22:54:09Z",
+            "open_issues": 495,
             "owner": "netdata",
             "repo": "netdata",
-            "stars": 81729,
+            "stars": 81751,
             "topics": [
               "ai",
               "anomaly-detection",
@@ -644,10 +644,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-02-28T16:30:21Z",
-            "open_issues": 2607,
+            "open_issues": 2608,
             "owner": "microsoft",
             "repo": "azuredatastudio",
-            "stars": 7671,
+            "stars": 7672,
             "topics": [
               "azure",
               "azure-data-studio",
@@ -790,10 +790,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-15T22:22:57Z",
-                "open_issues": 142,
+                "open_issues": 146,
                 "owner": "WayfireWM",
                 "repo": "wayfire",
-                "stars": 3089,
+                "stars": 3093,
                 "topics": [
                   "wayfire",
                   "wayland",
@@ -845,7 +845,7 @@
                 "open_issues": 37,
                 "owner": "mviereck",
                 "repo": "x11docker",
-                "stars": 6349,
+                "stars": 6348,
                 "topics": [
                   "containers",
                   "desktop",
@@ -884,10 +884,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-10-29T15:43:36Z",
-                "open_issues": 142,
+                "open_issues": 143,
                 "owner": "emersion",
                 "repo": "mako",
-                "stars": 3323,
+                "stars": 3326,
                 "topics": [
                   "cli",
                   "notifications",
@@ -909,11 +909,11 @@
                 "id": 34106838,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-13T01:23:13Z",
-                "open_issues": 85,
+                "last_commit": "2026-12-02T18:09:18Z",
+                "open_issues": 86,
                 "owner": "Smithay",
                 "repo": "wayland-rs",
-                "stars": 1454,
+                "stars": 1456,
                 "topics": [
                   "rust",
                   "wayland"
@@ -931,7 +931,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:59:17.233Z",
+    "last_updated": "2026-12-02T23:16:13.655Z",
     "original_repository_info": {
       "archived": false,
       "description": "Qt Guide",
